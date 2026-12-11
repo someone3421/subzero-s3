@@ -1,0 +1,4 @@
+secrets.h
+*.stl
+build/
+.pio/
